@@ -125,9 +125,6 @@ I build agentic AI for sales outreach, a product where AI agents run email campa
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=asma-hachaichi&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asma-hachaichi&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=asma-hachaichi&hide_border=true&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
 
 </div>
