@@ -47,25 +47,25 @@ I build agentic AI for sales outreach, a product where AI agents run email campa
 </td>
 <td width="50%" valign="top">
 
-**AI-Powered Data Qualifier** `private`<br/>
-<sub>A multi-agent system that audits datasets: profiling, statistics, text quality, key integrity and PII detection, with thresholds it learns to tune itself.</sub><br/>
-<sub><code>LangGraph</code> <code>Presidio</code> <code>PyOD</code> <code>ChromaDB</code></sub>
+**datalint-mcp** `private`<br/>
+<sub>An MCP server and Claude plugin that audits data quality, from duplicates and outliers to broken keys and personal data, tested with model-in-the-loop evals.</sub><br/>
+<sub><code>MCP</code> <code>Claude</code> <code>Python</code> <code>Evals</code></sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**Medical Assistant** `private`<br/>
-<sub>Document Q&A, medical entity extraction, summarization and PDF reports.</sub><br/>
-<sub><code>Mistral</code> <code>spaCy</code> <code>BART</code></sub>
+**AI-Powered Data Qualifier** `private`<br/>
+<sub>A multi-agent system that audits datasets: profiling, statistics, text quality, key integrity and PII detection, with thresholds it learns to tune itself.</sub><br/>
+<sub><code>LangGraph</code> <code>Presidio</code> <code>PyOD</code> <code>ChromaDB</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-**AI-Powered Data Integrator** `private`<br/>
-<sub>A LangGraph agent that understands and maps data from different sources.</sub><br/>
-<sub><code>LangGraph</code> <code>Python</code></sub>
+**Medical Assistant** `private`<br/>
+<sub>Document Q&A, medical entity extraction, summarization and PDF reports.</sub><br/>
+<sub><code>Mistral</code> <code>spaCy</code> <code>BART</code></sub>
 
 </td>
 </tr>
