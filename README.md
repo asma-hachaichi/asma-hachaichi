@@ -47,7 +47,7 @@ I build agentic AI for sales outreach, a product where AI agents run email campa
 </td>
 <td width="50%" valign="top">
 
-**datalint-mcp** `private`<br/>
+[**datalint-mcp**](https://github.com/asma-hachaichi/datalint-mcp)<br/>
 <sub>An MCP server and Claude plugin that audits data quality, from duplicates and outliers to broken keys and personal data, tested with model-in-the-loop evals.</sub><br/>
 <sub><code>MCP</code> <code>Claude</code> <code>Python</code> <code>Evals</code></sub>
 
