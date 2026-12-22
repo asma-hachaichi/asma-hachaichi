@@ -51,14 +51,14 @@ I build agentic AI for a sales-outreach product, where AI agents run email campa
 
 [**toolshift**](https://github.com/asma-hachaichi/toolshift)<br/>
 <sub>Shows whether a pull request changes which MCP tools a model picks, before it is merged. In its example, shortening one tool description took that tool's pick rate from 30 of 30 to 0 of 30.</sub><br/>
-<sub><code>MCP</code> <code>Evals</code> <code>CLI</code> <code>GitHub Action</code> <code>Python</code></sub>
+<sub><code>MCP</code> <code>Evals</code> <code>GitHub Action</code> <code>Python</code> <code>PyPI</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
 [**datalint-mcp**](https://github.com/asma-hachaichi/datalint-mcp)<br/>
 <sub>An MCP server and Claude plugin that audits data quality, from duplicates and outliers to broken keys and personal data, tested with model-in-the-loop evals.</sub><br/>
-<sub><code>MCP</code> <code>Claude</code> <code>Python</code> <code>Evals</code></sub>
+<sub><code>MCP</code> <code>Claude</code> <code>Evals</code> <code>Python</code> <code>PyPI</code></sub>
 
 </td>
 </tr>
