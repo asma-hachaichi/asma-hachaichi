@@ -26,7 +26,7 @@ const asma = {
 
 ## Currently
 
-I build agentic AI for sales outreach, a product where AI agents run email campaigns. I own its **Model Context Protocol (MCP) server** end to end, so people can run their whole account from Claude and other AI clients.
+I build agentic AI for a sales-outreach product, where AI agents run email campaigns. I own its **Model Context Protocol (MCP) server** end to end, so people can run their whole account from Claude and other AI clients.
 
 - **MCP server and AI client sign-in.** A shared tool layer with redaction, audit logging, retries and rate limits, so an AI client only sees what it should.
 - **30+ agent tools.** Reporting, a review inbox, lead diagnostics, campaign setup, page and video templates, and sandboxed rehearsals that test a campaign without emailing anyone.
@@ -38,18 +38,27 @@ I build agentic AI for sales outreach, a product where AI agents run email campa
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 **MCP Server and Claude Plugin** `private`<br/>
-<sub>A production MCP server with 30+ agent tools, plus the Claude plugin and skill that drive it.</sub><br/>
-<sub><code>MCP</code> <code>Claude</code> <code>TypeScript</code></sub>
+<sub>The MCP server for a sales-outreach product where AI agents run email campaigns: 30+ agent tools in production, a real model run against every tool on every pull request, and the public Claude plugin and skill that drive it.</sub><br/>
+<sub><code>MCP</code> <code>Claude</code> <code>TypeScript</code> <code>Evals</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[**toolshift**](https://github.com/asma-hachaichi/toolshift)<br/>
+<sub>Shows whether a pull request changes which MCP tools a model picks, before it is merged. In its example, shortening one tool description took that tool's pick rate from 30 of 30 to 0 of 30.</sub><br/>
+<sub><code>MCP</code> <code>Evals</code> <code>GitHub Action</code> <code>Python</code> <code>PyPI</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
 [**datalint-mcp**](https://github.com/asma-hachaichi/datalint-mcp)<br/>
 <sub>An MCP server and Claude plugin that audits data quality, from duplicates and outliers to broken keys and personal data, tested with model-in-the-loop evals.</sub><br/>
-<sub><code>MCP</code> <code>Claude</code> <code>Python</code> <code>Evals</code></sub>
+<sub><code>MCP</code> <code>Claude</code> <code>Evals</code> <code>Python</code> <code>PyPI</code></sub>
 
 </td>
 </tr>
